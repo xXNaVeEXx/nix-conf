@@ -36,11 +36,11 @@
     };
 
     pi = {
-      # Pinned on tag v1.6.1 (deterministic; tags since the upstream fix
+      # Pinned on tag v1.7.0 (deterministic; tags since the upstream fix
       # d71c66e "pack pi-schema for the install lock" build under nix).
-      # v1.6.1 is the minimum for the glm-5.4 model catalog on pi.dev
+      # v1.6.1 was the minimum for the glm-5.4 model catalog on pi.dev
       # (catalog minimumPiVersion 1.5.3, supportDeveloperRole compat).
-      url = "github:earendil-works/pi/ef4a1cfcca62b77ad3558337ff3e1c7f6beeadfe";
+      url = "github:earendil-works/pi/fb0fe823539f6d04850f6e34748c01f01f212e1f";
       # NO nixpkgs follows: our pinned nixpkgs' import-npm-lock chokes on pi's
       # package-lock ("attribute 'integrity' missing"); pi ships its own tested lock.
     };
